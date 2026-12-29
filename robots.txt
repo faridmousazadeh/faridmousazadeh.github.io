@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faridmousazadeh.github.io/syracuse-applied-data-science-portfolio/sitemap.xml
